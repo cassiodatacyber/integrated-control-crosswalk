@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this crosswalk, please cite it as below."
+title: "Integrated Control Crosswalk: ISO/IEC 27001, ISO/IEC 27701, ISO/IEC 42001, NIST CSF 2.0 and NIST AI RMF 1.0"
+type: dataset
+version: "0.1"
+date-released: "2026-12-07"
+authors:
+  - family-names: "Campos Marcelino"
+    given-names: "Cássio"
+license: CC-BY-4.0
+repository-code: "https://github.com/cassiodatacyber/integrated-control-crosswalk"
+keywords: ["ISO/IEC 27001", "ISO/IEC 27701", "ISO/IEC 42001", "NIST CSF 2.0", "NIST AI RMF", "crosswalk", "audit"]
